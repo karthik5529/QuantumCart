@@ -34,10 +34,7 @@ const Footer = () => {
                         <a href="#" className="social-icon twitter">TW</a>
                         <a href="#" className="social-icon instagram">IG</a>
                     </div>
-                    <div className="contact-info">
-                        <p><strong>Email:</strong> support@webprime.top</p>
-                        <p><strong>Phone:</strong> +91-63802-30778</p>
-                    </div>
+                   
                 </div>
             </div>
             <div className="footer-bottom">
