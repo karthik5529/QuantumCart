@@ -95,7 +95,6 @@ const Header = ({ user, cart, setSearchTerm, handleRemoveFromCart, handleClearCa
 
             {isGoldModalOpen && <GoldMembershipModal onClose={() => setGoldModalOpen(false)} />}
             
-            {/* THIS IS THE KEY CHANGE: Pass the handleLogout function as a prop */}
             {isProfileModalOpen && (
                 <UserProfileModal 
                     user={user} 
