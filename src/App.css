@@ -1,8 +1,3 @@
-/* ================================================================== */
-/* ==                 QuantumCart Main Stylesheet                  == */
-/* ================================================================== */
-
-/* --- General Body & App Styles --- */
 *,
 *::before,
 *::after {
@@ -98,9 +93,7 @@ body {
   border-radius: 2px;
 }
 
-/* ================================================================== */
-/* ---                     Header Styles (Desktop)                  --- */
-/* ================================================================== */
+
 .main-header {
   display: flex;
   align-items: center;
@@ -379,9 +372,9 @@ body {
   background-color: #4527a0;
 }
 
-/* ================================================================== */
-/* ---           Cart & Notification Dropdown Styles              --- */
-/* ================================================================== */
+
+/* Cart & Notification Dropdown Styles */
+
 .header-dropdown {
   position: absolute;
   top: 100%;
@@ -395,10 +388,9 @@ body {
   margin-top: 12px;
   border: 1px solid #eee;
   animation: dropdown-fade-in 0.2s ease-out;
-  /* --- NEW LAYOUT RULES --- */
   display: flex;
   flex-direction: column;
-  max-height: 550px; /* Overall height limit for the entire dropdown */
+  max-height: 550px; 
 }
 
 .header-dropdown::before {
@@ -438,8 +430,8 @@ body {
 
 .dropdown-body {
   padding: 15px;
-  overflow-y: auto;  /* Keep the scrollbar functionality */
-  flex-grow: 1;      /* Allow this section to grow and fill available space */
+  overflow-y: auto; 
+  flex-grow: 1;     
 }
 
 .dropdown-footer {
@@ -544,9 +536,9 @@ body {
     margin-bottom: 15px;
     font-size: 1.1rem;
 }
-/* ================================================================== */
-/* ---                 Gold Membership Modal Styles               --- */
-/* ================================================================== */
+
+/*Gold Membership Modal Styles */
+
 .modal-overlay {
   position: fixed;
   top: 0;
@@ -659,9 +651,8 @@ body {
   transform: scale(1.02);
 }
 
-/* ================================================================== */
-/* =================== RESPONSIVE DESIGN STYLES =================== */
-/* ================================================================== */
+/*RESPONSIVE DESIGN STYLES*/
+
 
 /* --- Tablet and Smaller Desktops --- */
 @media (max-width: 1024px) {
@@ -729,7 +720,6 @@ body {
     overflow: hidden;
     animation: dropdown-fade-in 0.2s;
     position: fixed;
-  /* or right: 0 depending on your layout */
   
   }
   .mobile-nav-menu a,
@@ -1431,8 +1421,7 @@ body {
 
   /* 2. Reposition the mobile navigation menu correctly */
   .mobile-nav-menu {
-    /* 'top: 100%' was positioning it relative to the page. 
-       This new value places it correctly below the now-fixed header. */
+
     top: 125px; /* Adjust this to match your header's height when the search bar wraps */
     width: 100%;
     left: 0;
@@ -1459,9 +1448,8 @@ body {
   background-color: #f7f9fa;
   transform: scale(1.01);
 }
-/* ================================================================== */
-/* ---               NEW: User Profile Modal Styles               --- */
-/* ================================================================== */
+/* NEW: User Profile Modal Styles */
+
 
 .profile-modal {
   background-color: #f7f9fa;
