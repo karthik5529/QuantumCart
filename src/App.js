@@ -54,8 +54,6 @@ function App() {
         }
     };
 
-    // NOTE: I'm including the definitions for these functions from our previous discussion
-    // so the file is complete and won't cause other errors.
     const handleRemoveFromCart = async (productId) => {
         try {
             const response = await fetch(`${API_BASE_URL}/api/cart/remove`, {
@@ -101,7 +99,6 @@ function App() {
     return (
         <div className="App">
             {user ? (
-                // THIS IS THE FIX: All props are now correctly placed inside the HomePage tag.
                 <HomePage 
                     user={user} 
                     cart={cart} 
