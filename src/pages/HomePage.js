@@ -6,7 +6,6 @@ import ProductDetailModal from '../components/ProductDetailModal';
 import Footer from '../components/Footer';
 import { API_BASE_URL } from '../config';
 
-// 1. Update the component to accept cart and handleAddToCart props
 const HomePage = ({ user, cart, handleAddToCart, handleRemoveFromCart, handleClearCart }) => {
   const [products, setProducts] = useState([]);
   const [searchTerm, setSearchTerm] = useState('');
@@ -14,7 +13,6 @@ const HomePage = ({ user, cart, handleAddToCart, handleRemoveFromCart, handleCle
   const [activeSale, setActiveSale] = useState(null);
   const [selectedProduct, setSelectedProduct] = useState(null);
 
-  // --- Time-Based Sale Logic (remains the same) ---
   useEffect(() => {
     const determineActiveSale = () => {
       const now = new Date();
@@ -22,7 +20,6 @@ const HomePage = ({ user, cart, handleAddToCart, handleRemoveFromCart, handleCle
       const hour = now.getHours();
       const month = now.getMonth();
 
-      // Indian Festival Season (September/October for Navaratri/Diwali)
       if (month === 8 || month === 9) { // Sept/Oct
         setActiveSale({
           title: "Grand Festive Sale",
@@ -62,7 +59,7 @@ const HomePage = ({ user, cart, handleAddToCart, handleRemoveFromCart, handleCle
     determineActiveSale();
   }, []);
 
-  // --- Fetch and Filter Products (remains the same) ---
+  // --- Fetch and Filter Products
   useEffect(() => {
     const fetchProducts = async () => {
       const params = new URLSearchParams();
@@ -84,7 +81,7 @@ const HomePage = ({ user, cart, handleAddToCart, handleRemoveFromCart, handleCle
     fetchProducts();
   }, [searchTerm, sortBy]);
 
-  // Memoized filtering (remains the same)
+  // Memoized filtering 
   const { flashSaleProducts, topDealsProducts } = useMemo(() => {
     const flashSaleItems = products.filter(p => p.flashSale);
     const topDealItems = products.filter(p => !p.flashSale).slice(0, 8);
@@ -102,7 +99,7 @@ const HomePage = ({ user, cart, handleAddToCart, handleRemoveFromCart, handleCle
     handleClearCart={handleClearCart}
 />      <main className="main-content">
         
-        {/* --- Dynamic Sale Banner (remains the same) --- */}
+        {/*Dynamic Sale Banner  */}
         {activeSale && (
           <div className={`sale-banner-container ${activeSale.theme}`}>
             <div className="sale-banner-content">
