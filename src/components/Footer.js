@@ -43,7 +43,7 @@ const Footer = () => {
             <div className="footer-bottom">
 <p>
   &copy; {new Date().getFullYear()} QuantumCart. All Rights Reserved. Designed with ❤️ by{' '}
-  <a href="https://webprime.top" target="_blank" rel="noopener noreferrer" style={{color:"white",textDecoration:"none"}}>webprime</a>.
+  <a href="https://in.linkedin.com/in/kaarthik-pranesh-836212334" target="_blank" rel="noopener noreferrer" style={{color:"white",textDecoration:"none"}}>KAARTHIK PRANESH</a>.
 </p>            </div>
         </footer>
     );
